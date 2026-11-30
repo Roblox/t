@@ -5,3 +5,4 @@ content_root = "lib"
 version = "1.2.6"
 license = "MIT"
 files = [ "init.lua" ]
+repository = "https://github.com/Roblox/t"
